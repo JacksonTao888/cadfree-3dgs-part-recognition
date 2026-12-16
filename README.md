@@ -5,6 +5,8 @@ by Chenxi Tao, Hong-In Won and Seung-Kyum Choi.
 Georgia Institute of Technology, and the Korea Institute of Industrial Technology.
 *Machine Vision and Applications* 38, 16 (2026). https://doi.org/10.1007/s00138-026-01945-3
 
+Author homepage: [Chenxi Tao, Georgia Tech](https://jacksontao888.github.io/)
+
 **Reconstruct → render → recognize.** From one short turntable video per part, we fit a 3D Gaussian
 Splatting twin, render it from 360 viewpoints to manufacture a labelled training set that never
 existed, and meta-train a small head over a frozen DINOv2 backbone that recognizes a real part by its
